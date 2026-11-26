@@ -24,6 +24,7 @@ export const metadata: Metadata = {
     "корпоративные мероприятия Сибирь",
   ],
   alternates: { canonical: homeUrl },
+  verification: { yandex: "12e86bd1f2dd6c32" },
   openGraph: {
     title: "Закулисье — ивент-агентство для корпоративных и деловых событий",
     description:
